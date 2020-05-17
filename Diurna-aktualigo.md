@@ -6,7 +6,6 @@ La procedo por la diurna transformo (formiko-celo: `srv-servo-github-diurne`) es
 
 1.   Eltrovi la pozicion (`sha_nf`) de la marko `nokta-formiko` (git tag) kaj per procezujo `voko-formiko` 
      krei la kadrajn dosierojn kaj ĉiujn indeksojn de la vortaro:
-
 - elarĥivigi la fontojn ĉe `sha_nf`
 -  krei la kadrajn kaj indeksajn dosierojn
 - krei dosieron `.reftempo` kun la nuna tempo
