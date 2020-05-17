@@ -4,7 +4,8 @@ Por la diurna aktualigo ni uzas markon (git tag) `nokta-formiko` por la pozicio,
 
 La procedo por la diurna transformo (formiko-celo: `srv-servo-github-diurne`) estas tiel:
 
-1.   Eltrovi la pozicion (`sha_nf`) de la marko `nokta-formiko` (git tag) kaj per procezujo `voko-formiko` 
+1.   Eltrovi la pozicion (`sha_nf`) de la marko `nokta-formiko` (git tag) kaj per 
+     procezujo [`voko-formiko`](https://github.com/revuloj/voko-formiko/wiki)
      krei la kadrajn dosierojn kaj ĉiujn indeksojn de la vortaro:
 
    - elarĥivigi la fontojn ĉe `sha_nf`
