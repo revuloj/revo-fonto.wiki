@@ -1,10 +1,10 @@
 Aktualigo de Reta Vortaro okazas per du paralelaj procedoj. Dum artikoloj ĉiuhore aktualiĝas, la indeksoj aktualiĝas nur diurne.
 
-Por la diurna aktualigo ni uzas markon (git tag) nokta-formiko por la pozicio, kiam laste aktualiĝis la vortaro.
+Por la diurna aktualigo ni uzas markon (git tag) `nokta-formiko` por la pozicio, kiam laste aktualiĝis la vortaro.
 
-La procedo por la diurna transformo (formiko-celo: srv-servo-github-diurne) estas tiel:
+La procedo por la diurna transformo (formiko-celo: `srv-servo-github-diurne`) estas tiel:
 
-1.   Eltrovi la pozicion (`sha_nf`) de la marko nokta-formiko (git tag) kaj per voko-formiko 
+1.   Eltrovi la pozicion (`sha_nf`) de la marko `nokta-formiko` (git tag) kaj per procezujo `voko-formiko` 
      krei la kadrajn dosierojn kaj ĉiujn indeksojn de la vortaro:
 
     - elarĥivigi la fontojn ĉe `sha_nf`
@@ -12,7 +12,7 @@ La procedo por la diurna transformo (formiko-celo: srv-servo-github-diurne) esta
     - krei dosieron `.reftempo` kun la nuna tempo
     - kopii la tuton kiel referenco
 
-2.   Eltrovi la pozicion de `HEAD master` (`sha_hm`) kaj per voko-formiko rekrei ĉion kiel en la unua paŝo,
+2.   Eltrovi la pozicion de `HEAD master` (`sha_hm`) kaj per `voko-formiko` rekrei ĉion kiel en la unua paŝo,
      sed laŭ la aktuala stato de la fonto-dosieroj:
 
 3.   Krei tgz-arĥivon kun ĉiuj dosieroj, kiuj diferencas inter ambaŭ versioj kaj aldoni liston de 
@@ -21,5 +21,5 @@ La procedo por la diurna transformo (formiko-celo: srv-servo-github-diurne) esta
 4.   Alŝuti la tgz-arĥivon al la publika servo (per ftp) kaj malpaki tie per CGI-skripto `uprevo.pl`.
      Tio ankaŭ aktualigas la datumbazon kaj RSS-fluon.
 
-5.   Movi la markojn nokta-formiko al `sha_hm`.
+5.   Movi la markojn `nokta-formiko` al `sha_hm`.
 
