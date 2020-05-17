@@ -18,8 +18,7 @@ La procedo por la diurna transformo (formiko-celo: `srv-servo-github-diurne`) es
 3.   Krei tgz-arĥivon kun ĉiuj dosieroj, kiuj diferencas inter ambaŭ versioj kaj aldoni liston de 
      forigitaj dosieroj (`bv_forigi_tiujn.lst`)
 
-4.   Alŝuti la tgz-arĥivon al la publika servo (per ftp) kaj malpaki tie per CGI-skripto `uprevo.pl`.
-     Tio ankaŭ aktualigas la datumbazon kaj RSS-fluon.
+4.   Alŝuti la tgz-arĥivon al la publika servo (per ftp) kaj malpaki tie per CGI-skripto `uprevo.pl`.     
 
 5.   Movi la markojn `nokta-formiko` al `sha_hm`.
 
