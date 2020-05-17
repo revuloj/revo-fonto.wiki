@@ -1,6 +1,6 @@
 Aktualigo de Reta Vortaro okazas per du paralelaj procedoj. Dum artikoloj ĉiuhore aktualiĝas, la indeksoj aktualiĝas nur diurne.
 
-La procedo per la procezujo [`voko-formiko`](procezujo) por la ĉiuhora transformo okazas tiel:
+La procedo per la procezujo [`voko-formiko`](https://github.com/revuloj/voko-formiko/wiki/Centra-pa%C4%9Do) por la ĉiuhora transformo okazas tiel:
 
 1.  Eltrovi la poziciojn de la marko `hora-formiko` (`sha_hf`) kaj `HEAD master` (`sha_hm`).
 
