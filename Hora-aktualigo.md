@@ -10,8 +10,8 @@ La procedo por la ĉiuhora transformo estas tiel:
     - krei novajn historio-dosierojn por ili
     - listigi dosierojn, kiuj foriĝis inter ambaŭ markoj
     - alŝuti la novajn artikolojn kune kun la XML-fontoj kaj koncernaj historio-dosieroj
-      al la publika servilo
-    - malpaki tie: tio aktualigas ankaŭ la datumbazon kaj la RSS-fluon
+      al la publika servilo (kiel tgz-arĥivo per ftp)
+    - malpaki tie per CGI-skripto `uprevo.pl`. Tio aktualigas ankaŭ la datumbazon kaj la RSS-fluon
 
 3.  Movi la markon `hora-formiko` al `sha_hm`
 
