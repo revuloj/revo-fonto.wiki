@@ -1,14 +1,17 @@
-La procedo por la ĉiuhora transformo estu tiel:
+Aktualigo de Reta Vortaro okazas per du paralelaj procedoj. Dum artikoloj ĉiuhore aktualiĝas, la indeksoj aktualiĝas nur diurne.
 
-    Eltrovu la poziciojn de la markoj nokta-formiko kaj hora-formiko (sha hf) kaj HEAD (sha H).
-    La marko hora-formiko ne estu pli frue ol nokta-formiko,
-    aliokaze ankoraŭ kuras aŭ ne sukcese finiĝis la ĉiunokta transformo.
-    Se ĉio estas bone per voko-formiko procedu jene:
+La procedo por la ĉiuhora transformo estas tiel:
 
-    eltrovu kiuj dosieroj ŝanĝiĝis inter sha hf kaj sha H
-    transformu tiujn dosierojn al artikoloj
-    kreu novajn historio-dosierojn
-    alŝutu la novajn artikolojn kaj koncernajn historio-dosierojn al la publika servilo
+1.  Eltrovi la poziciojn de la marko `hora-formiko` (`sha_hf`) kaj `HEAD master` (`sha_hm`).
 
-    Movu la markon hora-formiko al sha H
+2.  Aktualigi artikolojn kaj historiojn:
+    - eltrovi kiuj dosieroj ŝanĝiĝis inter `sha_hf` kaj `sha_hm`
+    - transformi tiujn dosierojn al artikoloj
+    - krei novajn historio-dosierojn por ili
+    - listigi dosierojn, kiuj foriĝis inter ambaŭ markoj
+    - alŝuti la novajn artikolojn kune kun la XML-fontoj kaj koncernaj historio-dosieroj
+      al la publika servilo
+    - malpaki tie: tio aktualigas ankaŭ la datumbazon kaj la RSS-fluon
+
+3.  Movi la markon `hora-formiko` al `sha_hm`
 
