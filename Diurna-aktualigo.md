@@ -2,11 +2,10 @@ Aktualigo de Reta Vortaro okazas per du paralelaj procedoj. Dum artikoloj ĉiuho
 
 Por la diurna aktualigo ni uzas markon (git tag) `nokta-formiko` por la pozicio, kiam laste aktualiĝis la vortaro.
 
-La procedo por la diurna transformo (formiko-celo: `srv-servo-github-diurne`) estas tiel:
+La procedo perl la procezujo [`voko-formiko`](https://github.com/revuloj/voko-formiko/wiki/Centra-pa%C4%9Do) por la diurna transformo (formiko-celo: `srv-servo-github-diurne`) okazas tiel:
 
 1.   Eltrovi la pozicion (`sha_nf`) de la marko `nokta-formiko` (git tag) kaj per 
-     procezujo [`voko-formiko`](https://github.com/revuloj/voko-formiko/wiki)
-     krei la kadrajn dosierojn kaj ĉiujn indeksojn de la vortaro:
+     `voko-formiko` krei la kadrajn dosierojn kaj ĉiujn indeksojn de la vortaro:
 
    - elarĥivigi la fontojn ĉe `sha_nf`
    - krei la kadrajn kaj indeksajn dosierojn
