@@ -16,7 +16,7 @@ Ambaŭ lingvoj havas komune, ke ili estas meta-lingvoj, do ili ne rekte esprimas
 
 Oni povas kompari la strukturmodelon de XML kun aliaj strukturmodeloj. 
 
-## Tradiciaj datumstrukturoj
+## tradiciaj datumstrukturoj
 
 Tradicie en programlingvoj oni uzas strukturojn kiel listoj (vektoro de numeritaj elementoj) kaj asociaj listoj (konsistantaj el paroj ŝlosilo-valoro) por strukturi datumojn. Se oni permesas nestadon, t.e. ke la elementoj/valoroj siavice estu tiaj strukturoj oni povas esprimi samkompleksajn strukturojn kiel XML. Fakte la programoj traktantaj XML interne uzas tian datumstrukturon nomatan DOM - dokument-objekt-modelo.
 
@@ -26,10 +26,12 @@ La du ĉefaj distingoj estas:
 
 Modernaj reprezentantoj de tiaj datumstrukturaj lingvoj estas JSON kaj YAML. PEr ambaŭ oni povas ekzemple esprimi la enhavon de formularo, sed ili ne subtenas tiun "miksitan enhavon" kiel XML.
 
-## Modernaj marko-lingvoj
+## modernaj marko-lingvoj
 
 Intertempe oni kreis nombron da pli modernaj markolingvoj (angle: markdown), kiuj ne funkcias per etikedoj, sed per konvencioj en la sintakso. Ekze. oni komencas titolon per nombro da `#`-signoj, alineoj dividiĝas per malplena linio. Emfazojn oni markas per asteriskoj ktp.
 
 Komune al tiuj lingvoj estas, ke ili ne estas meta-lingvoj, do ili limiĝas al sintakso de certa dokumentstrukturo, sed ne permesas difini specialan dokumenttipon ekz. por vortaro. Dum en Revo oni per 
 `<gra>...</gra>` esprimas gramatikan informon, oni povas tion ne fari aŭ nur per iu aldona privata konvencio en tia simpligita marko-lingvo.
+
+Ekzistas kelkaj tiaj marko-lingvoj, kiu iagrade subtenas semantikajn aldonojn, ekz. retext. La ĉefa problemo tie, estas, ke tiuj lingvoj estas ne normigitaj, sed konstruitaj ofte sur specifa programlingvo kaj lingvo-analizilo. Kaj se por ili ekzias pluraj realigoj, ili ne sekvas la samajn konvenciojn por tiaj semantikaj etendoj.
 
