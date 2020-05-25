@@ -16,7 +16,7 @@ Ambaŭ lingvoj havas komune, ke ili estas meta-lingvoj, do ili ne rekte esprimas
 
 Oni povas kompari la strukturmodelon de XML kun aliaj strukturmodeloj. 
 
-## tradiciaj datumstrukturoj
+## seriigaj lingvoj
 
 Tradicie en programlingvoj oni uzas strukturojn kiel listoj (vektoro de numeritaj elementoj) kaj asociaj listoj (konsistantaj el paroj ŝlosilo-valoro) por strukturi datumojn. Se oni permesas nestadon, t.e. ke la elementoj/valoroj siavice estu tiaj strukturoj oni povas esprimi samkompleksajn strukturojn kiel XML. Fakte la programoj traktantaj XML interne uzas tian datumstrukturon nomatan DOM - dokument-objekt-modelo. Oni povas *seriigi* tiajn datumstrukturojn al teksta dokumento. En tiu formo oni povus uzi ilin ankaŭ por verkado de dokumentoj.
 
