@@ -12,3 +12,24 @@ Ambaŭ lingvoj havas komune, ke ili estas meta-lingvoj, do ili ne rekte esprimas
 
 *Flanka noto*: origine oni transprenis de SGML la lingvon DTD por difini dokumenttipojn, sed intertempe ekzistas du pliaj tiaj difinlingvoj: XML-Schema kaj RelaxNG, kiuj povas pli limigi, kio estas permesata en la dokumento.
 
+# struktura klarigo
+
+Oni povas kompari la strukturmodelon de XML kun aliaj strukturmodeloj. 
+
+## Tradiciaj datumstrukturoj
+
+Tradicie en programlingvoj oni uzas strukturojn kiel listoj (vektoro de numeritaj elementoj) kaj asociaj listoj (konsistantaj el paroj ŝlosilo-valoro) por strukturi datumojn. Se oni permesas nestadon, t.e. ke la elementoj/valoroj siavice estu tiaj strukturoj oni povas esprimi samkompleksajn strukturojn kiel XML. Fakte la programoj traktantaj XML interne uzas tian datumstrukturon nomatan DOM - dokument-objekt-modelo.
+
+La du ĉefaj distingoj estas:
+- tiaj datumstrukturoj estas faritaj por trakti ilin ĉefe per programoj, ne por verki dokumentojn. Tial ekzemple signovicojn oni devas protekti per citiloj kaj oni ordinare ne povas verki plurliniajn alinerojn sen uzi specialan sintakson, kiel ĉenigo de unuopaj linioj aŭ enmeti `\n` por marki linifinon
+- XML provizas ion, kion oni nomas "miksita enhavo", do oni povas miksi fluantan tekston kun strukturita enhavo. En Revo ni ekz. povas ŝovi klarion en tradukon, kiu siavice aperas en la teksto de difino. En tradiciaj datumstrukturo oni povas tion nur esprimi per "teksto antaŭ la strukturo", "la strukturo", "teksto post la strukturo". Fakte en la DOM ĝuste tiel aperas la miksita enhavo, sed tio estas iom nenatura, se oni volas verki dokumentojn.
+
+Modernaj reprezentantoj de tiaj datumstrukturaj lingvoj estas JSON kaj YAML. PEr ambaŭ oni povas ekzemple esprimi la enhavon de formularo, sed ili ne subtenas tiun "miksitan enhavon" kiel XML.
+
+## Modernaj marko-lingvoj
+
+Intertempe oni kreis nombron da pli modernaj markolingvoj (angle: markdown), kiuj ne funkcias per etikedoj, sed per konvencioj en la sintakso. Ekze. oni komencas titolon per nombro da `#`-signoj, alineoj dividiĝas per malplena linio. Emfazojn oni markas per asteriskoj ktp.
+
+Komune al tiuj lingvoj estas, ke ili ne estas meta-lingvoj, do ili limiĝas al sintakso de certa dokumentstrukturo, sed ne permesas difini specialan dokumenttipon ekz. por vortaro. Dum en Revo oni per 
+`<gra>...</gra>` esprimas gramatikan informon, oni povas tion ne fari aŭ nur per iu aldona privata konvencio en tia simpligita marko-lingvo.
+
