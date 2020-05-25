@@ -4,7 +4,7 @@ Kial Reta Vortaro uzas XML kiel fonto-lingvo, kvankam ĝi estas ne tro eleganta 
 
 La unua, ankoraŭ ne publika provo enretigi kompleksstrukturan vortaron kiel PV kaj PIV okazis per SGML (Standard Generalized Markup Language - Norma Ĝeneraligita Markolingvo) kun transformlingvo DSSSL (Document Style Semantics and Specification Language - Dokumentstila Semantiko- kaj Specifolingvo). Tiutempe, 1997, ĝi estis la plej moderna maniero kodigi kompleksajn dokumentojn, ekz. uzata de eldonejoj por siaj verkoj. 
 
-Tamen SGML havis la malavantaĝon, ke ĝi estis iom tro fleksebla, ekz. oni povis forlasi la finan markon, agordi la manieron de markado ks. Tiel ekestis ambiguecaj situacioj, malfacile analizeblaj de la algoritmoj kaj sekve malfaciligantaj la forigadon de sintakseraroj en la teksto.
+Tamen SGML havis la malavantaĝon, ke ĝi estis iom tro fleksebla, ekz. oni povis forlasi la finan markon, agordi la manieron de markado ks. Tiel ekestis ambiguecaj situacioj, malfacile analizeblaj de la algoritmoj kaj sekve malfaciligantaj la forigadon de sintakseraroj en la teksto aŭ eĉ kaŭzantaj misinterpretadon kaj tiel malĝustajn dokumentojn.
 
 Tiel estiĝis en 1999 plisimpliga normo XML, kies destino estis ne nur verki dokumentojn, sed fariĝi la lingvo, kiu funkciigas la Tut-Teran Teksaĵon. Ĝi tuj ricevis larĝan subtenon de produktantoj de XML-analiziloj kaj transformiloj (plej konata XSLT - eXtensible Stylesheet Language Transformation - Etendebla Stildifina Lingvo-Transformo) k.m.p. Ekzemplo de simpligo en XML: alie ol en SGML oni devas havi ĉiam finan markon, sed oni povas kunigi komencan kaj finan markon per `<.../>` anstatŭ `<...></...>`.
 
