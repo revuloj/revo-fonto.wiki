@@ -6,7 +6,7 @@ La unua, ankoraŭ ne publika provo enretigi kompleksstrukturan vortaron kiel PV 
 
 Tamen SGML havis la malavantaĝon, ke ĝi estis iom tro fleksebla, ekz. oni povis forlasi la finan markon, agordi la manieron de markado ks. Tiel ekestis ambiguecaj situacioj, malfacile analizeblaj de la algoritmoj kaj sekve malfaciligantaj la forigadon de sintakseraroj en la teksto.
 
-Tiel estiĝis en 1999 plisimpliga normo XML, kiu tuj ricevis larĝan subtenon de produktantoj de XML-analiziloj kaj transformiloj (plej konata XSLT - eXtensible Stylesheet Language Transformation - Etendebla Stildifina Lingvo-Transformo). En XSL ekzemple oni devas havi finan markon, sed oni povas kunigi komencan kaj finan markon per `<.../>` anstatŭ `<...></...>`.
+Tiel estiĝis en 1999 plisimpliga normo XML, kies destino estis ne nur verki dokumentojn, sed fariĝi la lingvo, kiu funkciigas la Tut-Teran Teksaĵon. Ĝi tuj ricevis larĝan subtenon de produktantoj de XML-analiziloj kaj transformiloj (plej konata XSLT - eXtensible Stylesheet Language Transformation - Etendebla Stildifina Lingvo-Transformo) k.m.p. Ekzemplo de simpligo en XML: alie ol en SGML oni devas havi ĉiam finan markon, sed oni povas kunigi komencan kaj finan markon per `<.../>` anstatŭ `<...></...>`.
 
 Ambaŭ lingvoj havas komune, ke ili estas meta-lingvoj, do ili ne rekte esprimas la gramatikon, sed nur la sintakson kaj oni aldone difinas la strukturon de la propraj dokumentoj per dokumenttip-difino. Ĝi specifas, kiuj etikedoj kaj kombinoj de ili estas permesitaj. Do unu dokumenttipo povas konsisti el ĉapitroj, kiuj konsistas el alineoj, kiuj povas esti proza teksto aŭ poemoj ktp. Alia dokumenttipo povas esti vortaro el alineoj konsistantaj el kapvorto kaj difina strukturo kun ekzemploj kaj tradukoj, kiel ni uzas ĝin por Reta Vortaro. Oni nomas tiujn dokumenttipdifinojn ankaŭ aplikoj de la metalingvo XML.
 
@@ -35,3 +35,10 @@ Komune al tiuj lingvoj estas, ke ili ne estas meta-lingvoj, do ili limiĝas al s
 
 Ekzistas kelkaj tiaj marko-lingvoj, kiu iagrade subtenas semantikajn aldonojn, ekz. retext. La ĉefa problemo tie, estas, ke tiuj lingvoj estas ne normigitaj, sed konstruitaj ofte sur specifa programlingvo kaj lingvo-analizilo. Kaj se por ili ekzias pluraj realigoj, ili ne sekvas la samajn konvenciojn por tiaj semantikaj etendoj.
 
+## nia propra redakto-lingvo
+
+Restas la ebleco krei nian propran redakto-lingvon speciale konstruita por Revo. Ekzemple anstataŭ skribi `uzo tip="fak">MAT</uzo>` oni povus difini ŝlosilvortojn por la fakoj kaj skribi nur `MAT` aŭ eble `[MAT]`. La ĉefa problemo pri tio estas, ke verki novan komputilan lingvon estas arto, kiu povas postuli plurajn jarojn da programista laboro. Ekzias iloj, kiuj subtenas la verkadon, sed ĝi restas arto. 
+
+Por propra lingvo oni bezonas gramatikon, kiu fidinde funkcias, lingvoanalizilon kaj transformilon. La lingvoanalizilo estas la plej malfacila parto, ĉar ĝi devas ne nur analizi ĝustajn dokumentojn, sed ankaŭ sintakse erarajn kaj redoni eraro-mesaĝojn sufiĉe taŭgajn por povi trovi kaj korekti la eraron en la dokumento. Oni povas ŝpari modifeblan transformilon, se oni ĉiam ekz. transformas al XML kaj poste uzas ties transformilojn kiel XSLT kaj la gramatikon oni povas derivi de la dokumentstrukturo de Revo.
+
+Fine oni atingas ne pli bonan situacion ol kiel ĉe retext kaj parencoj: oni baziĝas sur realigo en specifa programlingvoj kaj specifa analizilo, kies flegadon oni devas certigi per propraj fortoj. Oni ne povas profiti de centoj da programistoj, kiuj estas flegantoj de la ekosistemo ĉirkaŭ XML.
