@@ -22,7 +22,7 @@ Tradicie en programlingvoj oni uzas strukturojn kiel listoj (vektoro de numerita
 
 La du ĉefaj distingoj estas:
 - tiaj seriigitaj datumstrukturoj estas faritaj por trakti ilin ĉefe per programoj, ne por verki dokumentojn. Tial ekzemple signovicojn oni devas protekti per citiloj kaj oni ordinare ne povas verki plurliniajn alineojn sen uzi specialan sintakson, kiel ĉenigo de unuopaj linioj aŭ enmeti `\n` por marki linifinon
-- XML provizas ion, kion oni nomas "miksita enhavo", do oni povas miksi fluantan tekston kun strukturita enhavo. En Revo ni ekz. povas ŝovi klarion en tradukon, kiu siavice aperas en la teksto de difino. En tradiciaj datumstrukturo oni povas tion nur esprimi per "teksto antaŭ la strukturo", "la strukturo", "teksto post la strukturo". Fakte en la DOM ĝuste tiel aperas la miksita enhavo, sed tio estas iom nenatura, se oni volas verki dokumentojn.
+- XML provizas ion, kion oni nomas "miksita enhavo", do oni povas miksi fluantan tekston kun strukturita enhavo. En Revo ni ekz. povas ŝovi la tekston de klarigo en tekston de traduko, kiu siavice aperas meze en la teksto de difino. En tradiciaj datumstrukturoj oni povas tion nur esprimi per "teksto antaŭ la strukturo", "la strukturo", "teksto post la strukturo". Fakte en la DOM ĝuste tiel aperas la miksita enhavo, sed tio estas iom nenatura, se oni volas verki dokumentojn.
 
 Modernaj reprezentantoj de tiaj datumstrukturaj lingvoj estas JSON kaj YAML. PEr ambaŭ oni povas ekzemple esprimi la enhavon de formularo, sed ili ne subtenas tiun "miksitan enhavon" kiel XML.
 
