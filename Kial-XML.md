@@ -28,7 +28,7 @@ Modernaj reprezentantoj de tiaj seriigaj lingvoj estas JSON kaj YAML. Per ambaŭ
 
 ## modernaj marko-lingvoj
 
-Intertempe oni kreis nombron da pli modernaj markolingvoj (angle: markdown), kiuj ne funkcias per etikedoj, sed per konvencioj en la sintakso. Ekze. oni komencas titolon per nombro da `#`-signoj, alineoj dividiĝas per malplena linio. Emfazojn oni markas per asteriskoj ktp.
+Intertempe oni kreis nombron da pli modernaj markolingvoj (angle: markdown), kiuj ne funkcias per etikedoj, sed per konvencioj en la sintakso. Ekze. oni komencas titolon per nombro da `#`-signoj, alineoj dividiĝas per malplena linio. Emfazojn oni markas per asteriskoj ktp. Plej konata estas tiu variaĵo uzata en Vikipedio por verki ties artikolojn.
 
 Komune al tiuj lingvoj estas, ke ili ne estas meta-lingvoj, do ili limiĝas al sintakso de certa dokumentstrukturo, sed ne permesas difini specialan dokumenttipon ekz. por vortaro. Dum en Revo oni per 
 `<gra>...</gra>` esprimas gramatikan informon, oni povas tion ne fari aŭ nur per iu aldona privata konvencio en tia simpligita marko-lingvo.
