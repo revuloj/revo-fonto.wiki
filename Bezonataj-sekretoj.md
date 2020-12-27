@@ -3,11 +3,11 @@ La regula aktualigado de Reta Vortaro en la publika servo bezonas kelkajn sekret
 Redaktoj estas sendataj (tradicie kaj plu parte) tra repoŝto. Por legi kaj skribi en la poŝtfako necesas la sekretoj:
 - SMTP_PASSWORD / SMTP_USER
 
-Intertempe redaktoj ankaŭ venas sigelite tra gist.github.com sub uzanto `reta-vortaro`. Por tio uziĝas:
+Intertempe redaktoj ankaŭ venas sigelite tra `https://gist.github.com/reta-vortaro`. Por tio uziĝas:
 - REVO_TOKEN
 - SIGELILO
 
-Unua por aliri la API de gist.github.com kaj la dua por kontroli la sigelon de redakto.
+Unua por aliri la API de gist.github.com kaj ankaŭ agordita sub la uzanto `reta-vortaro`, la dua por kontroli la sigelon de redakto.
 
 Aktualigitaj dosieroj estas pakite sendataj per `ftp` kaj malpakitaj helpe de CGI-skripto. Necesaj sekretoj:
 - FTP_USER / FTP_PASSWD
