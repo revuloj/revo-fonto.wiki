@@ -1,0 +1,15 @@
+La regula aktualigado de Reta Vortaro en la publika servo bezonas kelkajn sekretojn por aliri la servilon, kiu estas zorgata de administranto Wieland Pusch. Le retnomo reta-vortaro.de havas krom-posedanton Germanan Esperanto-Asocion, bazajn funkciojn de la servilo ankaŭ povas aliri Wolfram Diestel. La sekretoj estas agorditoj por la redaktoservo sub `revo-fonto - Settings - Secrets`
+
+Redaktoj estas sendataj (tradicie kaj plu parte) tra repoŝto. Por legi kaj skribi en la poŝtfako necesas la sekretoj:
+- SMTP_PASSWORD / SMTP_USER
+
+Intertempe redaktoj ankaŭ venas sigelite tra gist.github.com. Por tio uziĝas:
+- SIGELILO
+
+Aktualigitaj dosieroj estas pakite sendataj per `ftp` kaj malpakitaj helpe de CGI-skripto. Necesaj sekretoj:
+- FTP_USER / FTP_PASSWD
+- CGI_USER / CGI_PASSWD
+
+
+REVO_TOKEN
+
