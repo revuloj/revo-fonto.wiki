@@ -6,6 +6,7 @@ Redaktoj estas sendataj (tradicie kaj plu parte) tra repoŝto. Por legi kaj skri
 Intertempe redaktoj ankaŭ venas sigelite tra gist.github.com sub uzanto `reta-vortaro`. Por tio uziĝas:
 - REVO_TOKEN
 - SIGELILO
+
 Unua por aliri la API de gist.github.com kaj la dua por kontroli la sigelon de redakto.
 
 Aktualigitaj dosieroj estas pakite sendataj per `ftp` kaj malpakitaj helpe de CGI-skripto. Necesaj sekretoj:
