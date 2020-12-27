@@ -1,4 +1,4 @@
-La regula aktualigado de Reta Vortaro en la publika servo bezonas kelkajn sekretojn por aliri la servilon, kiu estas zorgata de administranto Wieland Pusch. Le retnomo reta-vortaro.de havas krom-posedanton Germanan Esperanto-Asocion, bazajn funkciojn de la servilo ankaŭ povas aliri Wolfram Diestel. La sekretoj estas agorditoj por la redaktoservo sub `revo-fonto - Settings - Secrets`
+La regula aktualigado de Reta Vortaro en la publika servo bezonas kelkajn sekretojn por aliri la servilon `reta-vortaro.de`, kiu estas zorgata de administranto Wieland Pusch. Le retnomo reta-vortaro.de havas krom-posedanton Germanan Esperanto-Asocion, bazajn funkciojn de la servilo ankaŭ povas aliri Wolfram Diestel. La sekretoj estas agorditoj por la redaktoservo sub `revo-fonto - Settings - Secrets`
 
 Redaktoj estas sendataj (tradicie kaj plu parte) tra repoŝto. Por legi kaj skribi en la poŝtfako necesas la sekretoj:
 - SMTP_PASSWORD / SMTP_USER
