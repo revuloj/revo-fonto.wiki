@@ -1,3 +1,5 @@
+Tiuj informoj celas administranton de Revo!
+
 Aktualigo de Reta Vortaro okazas per du paralelaj procedoj. Dum artikoloj ĉiuhore aktualiĝas, la indeksoj aktualiĝas nur diurne.
 
 La procedo per la procezujo [`voko-formiko`](https://github.com/revuloj/voko-formiko/wiki/Centra-pa%C4%9Do) por la ĉiuhora transformo okazas tiel:
