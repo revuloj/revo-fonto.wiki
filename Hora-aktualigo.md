@@ -1,4 +1,4 @@
-Tiuj informoj celas administranton de Revo!
+_Tiuj informoj celas administranton de Revo!_
 
 Aktualigo de Reta Vortaro okazas per du paralelaj procedoj. Dum artikoloj ĉiuhore aktualiĝas, la indeksoj aktualiĝas nur diurne.
 
