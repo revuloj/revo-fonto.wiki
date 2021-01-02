@@ -1,3 +1,5 @@
+_Tiuj informoj celas administranton de Revo!_
+
 Aktualigo de Reta Vortaro okazas per du paralelaj procedoj. Dum artikoloj ĉiuhore aktualiĝas, la indeksoj aktualiĝas nur diurne.
 
 Por la diurna aktualigo ni uzas markon (git tag) `nokta-formiko` por la pozicio, kiam laste aktualiĝis la vortaro.
