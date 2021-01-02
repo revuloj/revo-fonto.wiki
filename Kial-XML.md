@@ -1,3 +1,5 @@
+_Tiuj informoj celas programistojn kaj interesitajn redaktantojn de Revo!_
+
 Kial Reta Vortaro uzas XML kiel fonto-lingvo, kvankam ĝi estas ne tro eleganta lingvo por redaktado? Jen rekonsidero el pluraj vidpunktoj.
 
 # historia klarigo
